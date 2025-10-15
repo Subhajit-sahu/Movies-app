@@ -52,8 +52,6 @@ The UI is fully responsive and optimized for both desktop and mobile. Favorite m
 - **Browse All Movies** – Explore thousands of movies fetched from TMDB API.
 - **Search Movies** – Search titles efficiently with debounced input.
 - **Trending Movies Section** – Highlights popular movies based on ratings.
-- **Movie Details Modal** – Click any movie to see overview, trailer, and info.
-- **Favorites & Watchlist** – Save movies to your favorites or watch later list.
 - **Hover Animations & Rating Badges** – Visual feedback on hover and rating highlights.
 - **Responsive Design** – Works seamlessly across all devices.
 
